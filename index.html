@@ -1,0 +1,686 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daivnnagruha Studio | Luxury Cinematic Photography & Videography</title>
+    <meta name="description" content="Daivnnagruha Studio is Bangalore's elite digital production studio. We craft raw human emotions into premium visual masterpieces. Wedding films, fashion lookbooks, and storytelling campaigns Pan India.">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <!-- Cinematic Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">DAIVNNAGRUHA <span>STUDIO</span></div>
+            <div class="preloader-tagline">“Crafting Emotions Into Timeless Frames.”</div>
+            <div class="preloader-bar"><div class="preloader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Page Transition Overlay -->
+    <div class="page-transition-overlay">
+        <div class="transition-loader">
+            <div class="loader-logo">DAIVNNAGRUHA <span>STUDIO</span></div>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Floating Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+                        <a href="index.html" class="nav-logo">
+                <img src="assets/logo.png" alt="Daivnnagruha Studio" class="brand-logo-img">
+            </a>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="films.html" class="nav-link">Films</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="testimonials.html" class="nav-link">Testimonials</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+            </div>
+            <div class="nav-cta">
+                <a href="contact.html" class="btn btn-outline" style="padding: 0.6rem 1.4rem;">Book Studio</a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="films.html" class="nav-link">Films</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="testimonials.html" class="nav-link">Testimonials</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+        <a href="contact.html" class="btn btn-primary mt-3">Book Studio Now</a>
+    </div>
+
+    <!-- Fullscreen Split Hero Section -->
+    <section class="hero-section split-hero">
+        <!-- Left Side Content -->
+        <div class="hero-left-content">
+            <div class="hero-tagline-wrapper">
+                <div class="hero-tagline">Crafting Emotions Into Timeless Frames</div>
+                <div class="hero-tagline-line"></div>
+            </div>
+            <h1 class="hero-title">Every Moment<br>Deserves A<br><span>Timeless Story.</span></h1>
+            <p class="hero-subtext">
+                Luxury photography and cinematic storytelling crafted to preserve emotions beyond time.
+            </p>
+            <div class="hero-btns">
+                <a href="portfolio.html" class="btn btn-primary">View Portfolio <i class="fas fa-arrow-right" style="margin-left: 0.8rem; font-size: 0.8rem;"></i></a>
+                <a href="#booking" class="btn btn-outline">Book Your Story</a>
+            </div>
+        </div>
+
+        <!-- Right Side Image Slider -->
+        <div class="hero-right-slider">
+            <div class="hero-slider">
+                <div class="hero-slide active">
+                    <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=1920&auto=format&fit=crop" alt="Traditional Indian Wedding Couple" class="hero-img">
+                </div>
+                <div class="hero-slide">
+                    <img src="https://images.unsplash.com/photo-1519225495810-7517cbd14bc4?q=80&w=1920&auto=format&fit=crop" alt="Emotional Sunset Luxury Couple" class="hero-img">
+                </div>
+                <div class="hero-slide">
+                    <img src="https://images.unsplash.com/photo-1607190074257-dd4b7af0309f?q=80&w=1920&auto=format&fit=crop" alt="Candid Warm Wedding Moments" class="hero-img">
+                </div>
+                <div class="hero-slide">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1920&auto=format&fit=crop" alt="Grand Luxury Celebration Event" class="hero-img">
+                </div>
+            </div>
+            <div class="hero-right-overlay"></div>
+        </div>
+
+        <!-- Floating Social Icons (Left Side) -->
+        <div class="hero-social-float">
+            <a href="https://instagram.com" target="_blank" class="social-float-card" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="social-float-card" aria-label="Instagram Reels">
+                <i class="fas fa-film"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" class="social-float-card" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+        </div>
+
+        <!-- Vertical Slider Indicators (Right Side) -->
+        <div class="hero-slider-indicators">
+            <div class="indicator-dot active" data-slide="0"></div>
+            <div class="indicator-dot" data-slide="1"></div>
+            <div class="indicator-dot" data-slide="2"></div>
+            <div class="indicator-dot" data-slide="3"></div>
+        </div>
+    </section>
+
+    <!-- Floating Stats Card (Overlapping Hero Bottom) -->
+    <div class="stats-overlap-container">
+        <div class="stats-overlap-card">
+            <div class="stats-col">
+                <div class="stats-icon"><i class="fas fa-smile"></i></div>
+                <div class="stats-info">
+                    <h3>500+</h3>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
+            <div class="stats-divider"></div>
+            <div class="stats-col">
+                <div class="stats-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="stats-info">
+                    <h3>Bangalore</h3>
+                    <p>Pan India Service</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Seamless Text Ticker -->
+    <div class="ticker-wrap" id="intro">
+        <div class="ticker">
+            <div class="ticker-item">Wedding Cinematography <span>âœ¦</span></div>
+            <div class="ticker-item">Fashion Lookbooks <span>âœ¦</span></div>
+            <div class="ticker-item">Editorial Storytelling <span>âœ¦</span></div>
+            <div class="ticker-item">Corporate Branding <span>âœ¦</span></div>
+            <div class="ticker-item">Pre-Wedding Stories <span>âœ¦</span></div>
+            <div class="ticker-item">Baby Shoots <span>âœ¦</span></div>
+            <div class="ticker-item">Product Portfolio <span>âœ¦</span></div>
+        </div>
+    </div>
+
+    <!-- Section 2: Signature Portfolio Showcase -->
+    <section class="section-padding" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-badge text-center">Selected Work</div>
+                <h2 class="section-title text-center">Signature <span>Portfolio</span></h2>
+                <p class="section-desc text-center">A handpicked editorial archive showcasing pristine lighting, raw expressions, and visual depth.</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Item 1: Weddings -->
+                <div class="portfolio-item col-6 tall">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop" alt="Weddings" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-cat">Weddings</span>
+                            <h3 class="portfolio-name">A Royal Promise</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2: Pre-Wedding -->
+                <div class="portfolio-item col-6 short">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200&auto=format&fit=crop" alt="Pre-Wedding" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-cat">Pre-Wedding</span>
+                            <h3 class="portfolio-name">The Sunset Whispers</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3: Engagement -->
+                <div class="portfolio-item col-4 short">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=800&auto=format&fit=crop" alt="Engagement" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-cat">Engagement</span>
+                            <h3 class="portfolio-name">Beginnings of Forever</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 4: Fashion -->
+                <div class="portfolio-item col-8 tall">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=1200&auto=format&fit=crop" alt="Fashion" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-cat">Fashion</span>
+                            <h3 class="portfolio-name">Vogue Editorial</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 5: Corporate -->
+                <div class="portfolio-item col-8 short">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1200&auto=format&fit=crop" alt="Corporate" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-cat">Corporate</span>
+                            <h3 class="portfolio-name">The Leadership Summit</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 6: Events -->
+                <div class="portfolio-item col-4 tall">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=800&auto=format&fit=crop" alt="Events" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-cat">Events</span>
+                            <h3 class="portfolio-name">The Grand Soiree</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 7: Baby Shoots -->
+                <div class="portfolio-item col-6 tall">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eb2?q=80&w=1200&auto=format&fit=crop" alt="Baby Shoots" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-cat">Baby Shoots</span>
+                            <h3 class="portfolio-name">Little Miracles</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 8: Product Shoots -->
+                <div class="portfolio-item col-6 short">
+                    <div class="portfolio-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=1200&auto=format&fit=crop" alt="Product Shoots" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-cat">Product Shoots</span>
+                            <h3 class="portfolio-name">Luxury Still Life</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 6rem;">
+                <a href="portfolio.html" class="btn btn-outline">Explore Full Portfolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Cinematic Films Showcase -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-badge">Featured Cinematic Works</div>
+                <h2 class="section-title">Stories Beyond <span>Frames</span></h2>
+                <p class="section-desc" style="margin-bottom: 5rem;">Every film is crafted to preserve emotions exactly the way they were felt.</p>
+            </div>
+
+            <div class="film-showcase-container">
+                <!-- Film 1 -->
+                <div class="film-showcase-item reveal">
+                    <div class="film-video-card">
+                        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200&auto=format&fit=crop" alt="Rajasthan Palace Vows Cover">
+                        <button class="film-play-btn" data-video="https://www.youtube.com/watch?v=dQw4w9WgXcQ" aria-label="Play Reel"><i class="fas fa-play"></i></button>
+                    </div>
+                    <div class="film-details">
+                        <span class="film-date">Rajasthan • Wedding Film</span>
+                        <h3 class="film-title">The Dunes of Devotion</h3>
+                        <p class="film-desc">A premium cinematic wedding film capturing majestic palace rites and unscripted laughs in the golden dunes of Rajasthan.</p>
+                        <a href="films.html" class="btn btn-text">Watch Films</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Emotional Storytelling Section -->
+    <section class="section-padding" style="position: relative; height: 70vh; display: flex; align-items: center; justify-content: center; overflow: hidden; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1;">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1920&auto=format&fit=crop" alt="Parallax Storytelling Image" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.25;">
+        </div>
+        <div class="container text-center" style="position: relative; z-index: 2; max-width: 800px;">
+            <div class="reveal">
+                <div class="section-badge">Our Creative Soul</div>
+                <h2 class="section-title" style="font-size: 3.8rem; line-height: 1.3;">We Don’t Just Capture Moments.<br><span>We Preserve Emotions.</span></h2>
+                <p class="text-muted" style="font-size: 1.1rem; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 2rem;">A visual archive crafted for generations to come.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Services Showcase -->
+    <section class="section-padding" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-badge text-center">Core Collections</div>
+                <h2 class="section-title text-center">Bespoke <span>Services</span></h2>
+                <p class="section-desc text-center">Every session is planned to match your unique story, combining professional directives with raw documentary captures.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-camera"></i></div>
+                    <h3 class="service-title">Wedding Photography</h3>
+                    <p class="service-desc">Luxury candid and classic photography capturing traditional splendor and spontaneous emotions.</p>
+                    <a href="services.html" class="btn btn-text">View Pricing</a>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-video"></i></div>
+                    <h3 class="service-title">Cinematic Videography</h3>
+                    <p class="service-desc">Theater-quality wedding films capturing slow-burn movement, original audio logs, and epic background scores.</p>
+                    <a href="services.html" class="btn btn-text">View Pricing</a>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-heart"></i></div>
+                    <h3 class="service-title">Pre-Wedding Shoots</h3>
+                    <p class="service-desc">Elegant lifestyle narrative captures set in breathtaking locations tailored to document your raw chemistry.</p>
+                    <a href="services.html" class="btn btn-text">View Pricing</a>
+                </div>
+                <!-- Card 4 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-tshirt"></i></div>
+                    <h3 class="service-title">Fashion Shoots</h3>
+                    <p class="service-desc">Haute couture designer campaigns, professional agency portfolio lookbooks, and high-fashion edits.</p>
+                    <a href="services.html" class="btn btn-text">View Pricing</a>
+                </div>
+                <!-- Card 5 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-glass-cheers"></i></div>
+                    <h3 class="service-title">Event Coverage</h3>
+                    <p class="service-desc">Elegant photographic documentation of engagements, family gatherings, receptions, and birthday events.</p>
+                    <a href="services.html" class="btn btn-text">View Pricing</a>
+                </div>
+                <!-- Card 6 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-building"></i></div>
+                    <h3 class="service-title">Corporate Shoots</h3>
+                    <p class="service-desc">High-level event visual documentation, office lookbooks, branding headshots, and corporate team portfolios.</p>
+                    <a href="services.html" class="btn btn-text">View Pricing</a>
+                </div>
+                <!-- Card 7 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-baby"></i></div>
+                    <h3 class="service-title">Baby Shoots</h3>
+                    <p class="service-desc">Delicate, sweet lifestyle newborn portraits and family photography, archiving small milestones.</p>
+                    <a href="services.html" class="btn btn-text">View Pricing</a>
+                </div>
+                <!-- Card 8 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-box"></i></div>
+                    <h3 class="service-title">Product Photography</h3>
+                    <p class="service-desc">Premium lighting layouts highlighting details and packaging textures for luxury brands.</p>
+                    <a href="services.html" class="btn btn-text">View Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Interactive Gallery Preview -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-badge text-center">Interactive Gallery</div>
+                <h2 class="section-title text-center">Visual <span>Vignettes</span></h2>
+                <p class="section-desc text-center">Click on any frame to preview high-resolution details in our interactive lightbox.</p>
+            </div>
+
+            <div class="signature-mosaic">
+                <div class="mosaic-item mosaic-1 reveal" style="cursor: zoom-in;">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop" alt="Pure Bridal Devotion">
+                    <div class="mosaic-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="mosaic-item mosaic-2 reveal" style="cursor: zoom-in;">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=600&auto=format&fit=crop" alt="Haute Couture Edit">
+                    <div class="mosaic-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="mosaic-item mosaic-3 reveal" style="cursor: zoom-in;">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=800&auto=format&fit=crop" alt="Pre-Wedding Sunset Walk">
+                    <div class="mosaic-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="mosaic-item mosaic-4 reveal" style="cursor: zoom-in;">
+                    <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=600&auto=format&fit=crop" alt="Wedding Ring Bands">
+                    <div class="mosaic-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="mosaic-item mosaic-5 reveal" style="cursor: zoom-in;">
+                    <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=1200&auto=format&fit=crop" alt="Pan India Aerial Views">
+                    <div class="mosaic-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Testimonials Slider -->
+    <section class="section-padding testimonial-section" style="border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-badge text-center">Love Notes</div>
+                <h2 class="section-title text-center">The Studio <span>Experience</span></h2>
+            </div>
+            
+            <div class="testimonial-container swiper reveal">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide testimonial-slide">
+                        <p class="testimonial-quote">“Daivnnagruha Studio didn't just capture our wedding; they made an absolute movie out of it. The team was extremely professional, and looking at the photographs still brings tears of joy to our eyes. Absolutely world class!”</p>
+                        <h4 class="testimonial-author">Meera & Arjun</h4>
+                        <p class="testimonial-relation">Palace Wedding, Udaipur</p>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide testimonial-slide">
+                        <p class="testimonial-quote">“Their cinematic eye is unmatched. We hired them for our fashion apparel launch in Bangalore, and the visuals looked incredibly premium. They truly understand light, shadow, and styling.”</p>
+                        <h4 class="testimonial-author">Karan Shah</h4>
+                        <p class="testimonial-relation">Creative Director, Aether India</p>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide testimonial-slide">
+                        <p class="testimonial-quote">“The level of artistry they bring to wedding photography is phenomenal. Every single candid capture feels like a frame from a romantic film. Highly recommended for couples looking for elite craftsmanship!”</p>
+                        <h4 class="testimonial-author">Pooja & Vikram</h4>
+                        <p class="testimonial-relation">Beach Wedding, Goa</p>
+                    </div>
+                </div>
+                <button class="swiper-nav swiper-prev" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+                <button class="swiper-nav swiper-next" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Instagram Showcase -->
+    <section class="section-padding" style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-badge text-center">Instagram Story</div>
+                <h2 class="section-title text-center">Follow <span>Our Journey</span></h2>
+                <p class="section-desc text-center">Follow <a href="https://www.instagram.com/daivnnagruhastudio" target="_blank" class="text-gold">@daivnnagruhastudio</a> and <a href="https://www.instagram.com/daivannagruha_films" target="_blank" class="text-gold">@daivannagruha_films</a> for daily updates and sneak peeks.</p>
+            </div>
+            
+            <div class="instagram-grid">
+                <div class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=400&auto=format&fit=crop" alt="Insta Post 1">
+                    <a href="https://www.instagram.com/daivnnagruhastudio" target="_blank" class="instagram-overlay" aria-label="Insta link"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400&auto=format&fit=crop" alt="Insta Post 2">
+                    <a href="https://www.instagram.com/daivnnagruhastudio" target="_blank" class="instagram-overlay" aria-label="Insta link"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=400&auto=format&fit=crop" alt="Insta Post 3">
+                    <a href="https://www.instagram.com/daivnnagruhastudio" target="_blank" class="instagram-overlay" aria-label="Insta link"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=400&auto=format&fit=crop" alt="Insta Post 4">
+                    <a href="https://www.instagram.com/daivnnagruhastudio" target="_blank" class="instagram-overlay" aria-label="Insta link"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=400&auto=format&fit=crop" alt="Insta Post 5">
+                    <a href="https://www.instagram.com/daivnnagruhastudio" target="_blank" class="instagram-overlay" aria-label="Insta link"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=400&auto=format&fit=crop" alt="Insta Post 6">
+                    <a href="https://www.instagram.com/daivnnagruhastudio" target="_blank" class="instagram-overlay" aria-label="Insta link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Booking CTA Section -->
+    <section class="section-padding booking-section" id="booking">
+        <div class="container">
+            <div class="booking-split">
+                <div class="booking-info">
+                    <div class="section-badge">Secure Your Frame</div>
+                    <h2 class="section-title" style="text-align: left;">Let’s Create Something <span>Timeless Together.</span></h2>
+                    <p class="booking-desc" style="color: var(--text-secondary); max-width: 450px;">
+                        Dates fill up rapidly, especially during the wedding seasons. Contact our booking desk to schedule a call and discuss your visual narrative.
+                    </p>
+                    <div class="booking-info-details">
+                        <div class="booking-detail-card">
+                            <div class="booking-detail-icon"><i class="fab fa-whatsapp"></i></div>
+                            <div class="booking-detail-text">
+                                <h4>WhatsApp Helpline</h4>
+                                <p><a href="https://wa.me/919620638589" target="_blank">+91 96206 38589</a></p>
+                            </div>
+                        </div>
+                        <div class="booking-detail-card">
+                            <div class="booking-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="booking-detail-text">
+                                <h4>Location Head</h4>
+                                <p>Bangalore, Karnataka (Serving Pan India)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="booking-form-wrapper">
+                    <form id="bookingForm" autocomplete="off">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label class="form-label" for="name">Your Name</label>
+                                <input type="text" id="name" class="form-control" placeholder="Enter name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email Address</label>
+                                <input type="email" id="email" class="form-control" placeholder="Enter email" required>
+                            </div>
+                        </div>
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone Number</label>
+                                <input type="tel" id="phone" class="form-control" placeholder="Enter phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="service">Select Service</label>
+                                <select id="service" class="form-control" required style="background-color: var(--bg-primary);">
+                                    <option value="" disabled selected>Choose service</option>
+                                    <option value="Wedding Film + Photography">Wedding Film + Photography</option>
+                                    <option value="Pre-Wedding Shoot">Pre-Wedding Shoot</option>
+                                    <option value="Fashion / Commercial">Fashion / Commercial Campaign</option>
+                                    <option value="Family / Private Event">Family / Private Event</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="date">Proposed Date</label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="details">Your Story & Requirements</label>
+                            <textarea id="details" class="form-control" placeholder="Tell us about your event, location, and creative expectations..."></textarea>
+                        </div>
+                        
+                        <div style="display: flex; gap: 1.5rem; margin-top: 2rem;">
+                            <button type="submit" class="btn btn-primary" style="flex: 1.2;">Book Your Shoot</button>
+                            <a href="https://wa.me/919620638589?text=Hi%20Daivnnagruha%20Studio%2C%20I%20would%20like%20to%20discuss%20a%20booking." target="_blank" class="btn btn-outline" style="flex: 0.8; display: flex; justify-content: center; align-items: center; gap: 0.8rem;">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Us
+                            </a>
+                        </div>
+                        
+                        <div id="formSuccess" class="form-success hidden">
+                            <i class="fas fa-check-circle text-gold" style="margin-right: 0.5rem;"></i> Booking request prepared! Redirecting to WhatsApp...
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: FAQ Preview Accordion -->
+    <section class="section-padding" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-badge text-center">Queries Answered</div>
+                <h2 class="section-title text-center">Frequently Asked <span>Questions</span></h2>
+            </div>
+            
+            <div class="faq-container reveal">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is your booking process?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>To lock down your calendar date, we require a 50% retainer fee and a signed contract. The remaining 40% is due on the event date, and 10% is paid upon final visual deliveries.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Are you available for outstation travel and destination weddings?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes. Although we are headquartered in Bangalore, we document stories Pan India and internationally. Travel and accommodation fees are billed at actuals.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is the average timeline for final photo and film delivery?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>To ensure high-fashion and cinematic standards, our color grading and editing takes time. Fully edited photos are delivered in 6-8 weeks, and films are processed in 10-12 weeks.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you allow packages to be customized?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. Every love story is different. We offer full package customizability, including specific crew numbers, drone additions, specialized pre-wedding lookbooks, and high-end albums.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Video Modal Element -->
+    <div class="video-modal">
+        <div class="video-modal-container">
+            <button class="video-modal-close" aria-label="Close Modal"><i class="fas fa-times"></i></button>
+            <iframe class="video-iframe" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Global Lightbox Modal Element for Interactive Gallery -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <span class="lightbox-close"><i class="fas fa-times"></i></span>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="Zoomed Capture">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand-col">
+                    <a href="index.html" class="footer-logo">DAIVNNAGRUHA <span>STUDIO</span></a>
+                    <p class="footer-statement">Crafting emotions into timeless frames. Capturing grand wedding celebrations, fashion lookbooks, and storytelling campaigns Pan India.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/daivnnagruhastudio" target="_blank" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.instagram.com/daivannagruha_films" target="_blank" class="footer-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919620638589" target="_blank" class="footer-social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Navigate</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="films.html">Films</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Studio</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ Queries</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact-col">
+                    <h4 class="footer-heading">Studio Desk</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Bangalore, Karnataka, India</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <span><a href="https://wa.me/919620638589" target="_blank">+91 96206 38589</a></span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="far fa-envelope"></i>
+                        <span><a href="mailto:info@daivnnagruhastudio.com">info@daivnnagruha.com</a></span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Daivnnagruha Studio. All rights reserved.</p>
+                <p class="footer-credit">Designed by Elite Creative Agency</p>
+                <p class="footer-seo" style="font-size: 0.7rem; color: var(--text-muted); margin-top: 1rem; opacity: 0.6; letter-spacing: 0.05em;">Keywords: Wedding Photography Bangalore • Cinematic Wedding Films India • Luxury Wedding Photography • Wedding Videography Bangalore • Cinematic Photography Studio • Premium Event Photography</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+

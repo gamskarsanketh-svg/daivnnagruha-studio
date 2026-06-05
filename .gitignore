@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Vercel and cache folders
+.vercel/
+.cache/
+
+# System files
+.DS_Store
+Thumbs.db
